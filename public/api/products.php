@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /**
- * ITCS333 A5 — products CRUD API.
+ * ITCS333 A5 –— products CRUD API.
  * Uses db() from src/db.php and prepared statements for all queries.
  */
 
